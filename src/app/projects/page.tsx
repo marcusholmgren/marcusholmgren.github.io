@@ -17,8 +17,19 @@ type Project = {
 
 const projects: Array<Project> = [
   {
+    name: 'csv2md 📊',
+    description:
+      'Convert small CSV files into clean GitHub Flavored Markdown tables for wiki pages. A pure Rust core with a command-line tool, WebAssembly bindings and a Svelte 5 web app that runs entirely in the browser.',
+    link: {
+      href: 'https://github.com/marcusholmgren/csv2md',
+      label: 'csv2md',
+    },
+    logo: gitHubLogo,
+  },
+  {
     name: 'Prompt Template Filler',
-    description: 'A simple web application that allows users to fill in prompt templates with dynamic values. It provides a user-friendly interface for creating and managing prompt templates, making it easy to generate customized prompts for various applications.',
+    description:
+      'A simple web application that allows users to fill in prompt templates with dynamic values. It provides a user-friendly interface for creating and managing prompt templates, making it easy to generate customized prompts for various applications.',
     link: {
       href: 'https://github.com/marcusholmgren/prompt-fill',
       label: 'prompt-fill',
